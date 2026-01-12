@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 ruby "~> 3.3"
 
-gem "rails", "~> 8.1.1"
+gem "rails", "~> 8.1.2"
 gem "puma", ">= 5.0"
 gem "mysql2", "~> 0.5.7"
 
